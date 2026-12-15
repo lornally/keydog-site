@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keydog — 全键盘操作的脑图软件</title>
+<meta name="description" content="Keydog 脑图软件：全键盘操作，纯文本 .dog 文件。Windows / Linux 本地版免费下载。">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<meta property="og:title" content="Keydog — 全键盘操作的脑图软件">
+<meta property="og:description" content="像编辑器一样操作脑图。Windows / Linux 本地版免费下载。">
+<meta property="og:image" content="assets/screenshot.png">
+<style>
+:root{
+  --bg:#0f1113; --panel:#16191c; --panel2:#1c2024;
+  --text:#e9ebed; --muted:#9aa1a8; --line:#272c31;
+  --green:#6ecf9b; --gold:#dfbe62;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC",sans-serif;
+  line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--green); text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1040px; margin:0 auto; padding:0 24px}
+header{padding:22px 0; border-bottom:1px solid var(--line)}
+header .wrap{display:flex; align-items:center; justify-content:space-between; gap:16px}
+.brand{display:flex; align-items:center; gap:10px; color:var(--text); font-weight:700; font-size:18px; letter-spacing:.2px}
+.brand img{width:30px; height:30px; border-radius:7px}
+nav{display:flex; gap:22px; font-size:14px}
+nav a{color:var(--muted)}
+nav a:hover{color:var(--text); text-decoration:none}
+.hero{padding:72px 0 40px; text-align:center}
+.eyebrow{display:inline-block; font-size:13px; color:var(--gold); border:1px solid rgba(223,190,98,.35); border-radius:999px; padding:3px 12px; margin-bottom:18px}
+h1{font-size:clamp(32px,5vw,52px); line-height:1.18; margin:0 0 18px; letter-spacing:-.5px}
+.lead{font-size:clamp(16px,2.2vw,20px); color:var(--muted); max-width:620px; margin:0 auto 30px}
+.cta{display:flex; justify-content:center; gap:14px; flex-wrap:wrap}
+.btn{display:inline-block; padding:12px 22px; border-radius:10px; font-weight:600; font-size:15px; border:1px solid var(--line); color:var(--text); background:var(--panel)}
+.btn:hover{text-decoration:none; background:var(--panel2)}
+.btn.primary{background:var(--green); color:#0c1410; border-color:var(--green)}
+.btn.primary:hover{filter:brightness(1.06); background:var(--green)}
+.meta{margin-top:16px; font-size:13px; color:var(--muted)}
+.shot{padding:26px 0 12px}
+.shot figure{margin:0; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--panel); box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.shot img{display:block; width:100%; height:auto}
+.shot figcaption{font-size:13px; color:var(--muted); text-align:center; padding:12px}
+section{padding:58px 0; border-top:1px solid var(--line)}
+h2{font-size:26px; margin:0 0 8px; letter-spacing:-.2px}
+.sub{color:var(--muted); margin:0 0 28px; font-size:15px}
+.features{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+.card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px}
+.card h3{margin:0 0 8px; font-size:16px}
+.card p{margin:0; font-size:14px; color:var(--muted)}
+.dl{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.dl .card{padding:24px}
+.dl h3{display:flex; align-items:center; gap:8px; font-size:18px; margin-bottom:12px}
+.dl p{color:var(--muted); font-size:14px; margin:0 0 12px}
+.dl ul{margin:0; padding-left:18px; color:var(--muted); font-size:14px}
+.dl li{margin:4px 0}
+.dl .btn{margin-top:16px; font-size:14px; padding:10px 16px}
+pre{background:#0b0d0f; border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; font-size:12.5px; line-height:1.6; color:#cfd4d8; margin:12px 0 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.notes ul{margin:0; padding-left:20px; color:var(--muted); font-size:14.5px}
+.notes li{margin:7px 0}
+.privacy{display:flex; gap:14px; flex-wrap:wrap; justify-content:center; text-align:center; color:var(--muted); font-size:14.5px}
+.privacy span{background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:8px 18px}
+footer{border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:13.5px}
+footer .wrap{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap}
+footer a{color:var(--muted)}
+footer a:hover{color:var(--text)}
+@media (max-width:760px){
+  .features{grid-template-columns:1fr}
+  .dl{grid-template-columns:1fr}
+  nav{display:none}
+  .hero{padding-top:48px}
+  section{padding:44px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#">
+      <img src="assets/icon.png" alt="Keydog 图标">
+      Keydog
+    </a>
+    <nav>
+      <a href="#features">功能</a>
+      <a href="#download">下载</a>
+      <a href="#notes">说明</a>
+      <a href="https://github.com/lornally/keydog-releases">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" style="border-top:0">
+      <span class="eyebrow">Windows / Linux 本地版 · 免费</span>
+      <h1>全键盘操作的脑图软件</h1>
+      <p class="lead">像编辑器一样操作脑图。摆脱鼠标操作暴政，双手不必离开键盘。</p>
+      <div class="cta">
+        <a class="btn primary" href="#download">下载 Windows / Linux 版</a>
+        <a class="btn" href="https://github.com/lornally/keydog-releases/releases/latest">查看 Releases</a>
+      </div>
+      <div class="meta">Windows 10 1809+ / 11 x64 · Linux x64 · 版本 26.12.15</div>
+    </section>
+
+    <div class="shot">
+      <figure>
+        <img src="assets/screenshot.png" alt="Keydog 界面截图：深色主题下的脑图节点与快捷键帮助">
+        <figcaption>界面截图（macOS 版；Windows / Linux 版布局与功能一致）</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>功能</h2>
+      <p class="sub">最伟大的脑图软件是 FreeMind；在无法再使用它的那一刻，作为铁粉做了这个替代品。</p>
+      <div class="features">
+        <div class="card">
+          <h3>全键盘操作</h3>
+          <p>方向键导航，空格进入编辑，Tab 新建儿子，Enter 新建弟弟。像编辑器一样操作脑图。</p>
+        </div>
+        <div class="card">
+          <h3>纯文本 .dog 文件</h3>
+          <p>基于缩进的纯文本树文档。任何编辑器都能打开，方便 diff、备份与版本管理。</p>
+        </div>
+        <div class="card">
+          <h3>多种脑图形态</h3>
+          <p>双边脑图、左轴、右轴、spine 垂直脊椎，随时切换文档形态。</p>
+        </div>
+        <div class="card">
+          <h3>标签页、分栏、多窗口</h3>
+          <p>同时打开多个脑图，拆成左右分栏或多窗口对照；最近打开记录可恢复。</p>
+        </div>
+        <div class="card">
+          <h3>搜索、聚焦、链接</h3>
+          <p>搜索定位节点，聚焦子树，逐层折叠展开，节点之间可建立链接。</p>
+        </div>
+        <div class="card">
+          <h3>AI / MCP</h3>
+          <p>内置 <code>--mcp</code> 入口，AI 客户端可直接读写本地 <code>.dog</code> 文件。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <h2>下载</h2>
+      <p class="sub">免费使用，不开源。版本与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。</p>
+      <div class="dl">
+        <div class="card">
+          <h3>Windows x64</h3>
+          <p>Windows 10 1809+ / Windows 11</p>
+          <ul>
+            <li>解压后双击 <code>main.exe</code></li>
+            <li>未签名：SmartScreen 提示时点「更多信息 → 仍要运行」</li>
+            <li>版本 26.12.15.205.f01688</li>
+          </ul>
+          <a class="btn primary" href="https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.205.f01688-windows-x64.zip">下载 Windows zip</a>
+        </div>
+        <div class="card">
+          <h3>Linux x64</h3>
+          <p>Ubuntu 等主流 x64 发行版</p>
+          <pre><code>mkdir keydog
+tar -xzf Keydog-26.12.15.204.f01688-linux-x64.tar.gz -C keydog
+cd keydog &amp;&amp; chmod +x main.bin &amp;&amp; ./main.bin</code></pre>
+          <ul>
+            <li>缺库：<code>sudo apt install libegl1 libxkbcommon-x11-0 libxcb-cursor0</code></li>
+            <li>版本 26.12.15.204.f01688</li>
+          </ul>
+          <a class="btn primary" href="https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.204.f01688-linux-x64.tar.gz">下载 Linux tar.gz</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap notes">
+      <h2>说明</h2>
+      <p class="sub">Windows / Linux 版是免费本地版，不追 macOS 功能对等。</p>
+      <ul>
+        <li>无 iCloud 云日记、版本历史、QuickLook、文件关联、托盘；本地编辑与 <code>.dog</code> 文件格式和 macOS 版相同。</li>
+        <li>未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。</li>
+        <li>标题点击改名不可用；在文件管理器里改名或移动文件后不跟随。</li>
+        <li>macOS 主版本通过 Mac App Store 发布，保留 iCloud 同步与 QuickLook。</li>
+        <li>问题反馈：<a href="https://github.com/lornally/keydog-releases/issues">GitHub Issues</a>（欢迎用中文提意见）。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2 style="text-align:center; margin-bottom:24px">隐私</h2>
+      <div class="privacy">
+        <span>不收集个人信息</span>
+        <span>不联网传输数据</span>
+        <span>所有文件存储在本地</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 Keydog · 免费使用，不开源</div>
+    <div>
+      <a href="https://github.com/lornally/keydog-releases/releases">Releases</a>
+      ·
+      <a href="https://github.com/lornally/keydog-releases/issues">Issues</a>
+      ·
+      <a href="https://github.com/lornally/keydog-site">Site 源码</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
