@@ -133,11 +133,10 @@ https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/K
 Windows / Linux 版是免费本地版，不追 macOS 功能对等。
 
 # notes
-- 无 iCloud 云日记、版本历史、QuickLook、文件关联、托盘；本地编辑与 <code>.dog</code> 文件格式和 macOS 版相同。
-- 未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。
-- 标题点击改名不可用；在文件管理器里改名或移动文件后不跟随。
-- macOS 主版本通过 Mac App Store 发布，保留 iCloud 同步与 QuickLook；iOS 版与 macOS 版共用同一 iCloud 日记。
-- 桌面版不开源；移动版 <a href="https://github.com/lornally/keyios">keyios</a> 与格式库 <a href="https://github.com/lornally/teadog">teadog</a> 开源。
+
+- Windows / Linux 版未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。
+
+- 移动版 <a href="https://github.com/lornally/keyios">keyios</a> 与格式库 <a href="https://github.com/lornally/teadog">teadog</a> 开源。
 - 问题反馈：<a href="https://github.com/lornally/keydog-releases/issues">GitHub Issues</a>（欢迎用中文提意见）。
 
 # privacy_title
@@ -146,7 +145,7 @@ Windows / Linux 版是免费本地版，不追 macOS 功能对等。
 # privacy_items
 - 不收集个人信息
 - 不联网传输数据
-- 所有文件存储在本地
+- 所有文件存储在本地/icloud
 
 # footer_left
-© 2026 Keydog · 桌面版不开源，移动版与格式库开源
+© 2026 Keydog · 桌面版免费，移动版与格式库开源
