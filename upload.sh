@@ -8,8 +8,9 @@ node build.mjs
 
 FILES="content.md index.template.html build.mjs index.html upload.sh README.md assets .github"
 if [ -n "$(git status --porcelain -- $FILES)" ]; then
-  git add $FILES
-  git commit -m "${1:-更新官网}" -- $FILES
+  # git add $FILES
+  git add -A
+  git commit -m "${1:-更新官网}" #-- $FILES
 fi
 
 git push
