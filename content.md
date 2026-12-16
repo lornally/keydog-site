@@ -131,8 +131,8 @@ https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/K
 
 # notes_sub
 
-- 移动版开源: <a href="https://github.com/lornally/keyios">keyios</a> 
-- 格式库开源: <a href="https://github.com/lornally/teadog">teadog</a> 
+移动版开源: <a href="https://github.com/lornally/keyios">keyios</a> 
+格式库开源: <a href="https://github.com/lornally/teadog">teadog</a> 
 
 # notes
 
