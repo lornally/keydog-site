@@ -171,6 +171,10 @@ footer a:hover{color:var(--text)}
         <div class="card">
           <h3>Android</h3>
           <p>{{android_desc}}</p>
+          <ul>
+            {{android_list}}
+          </ul>
+          <a class="btn primary" href="{{android_url}}">{{android_btn}}</a>
         </div>
         <div class="card">
           <h3>鸿蒙 HarmonyOS</h3>
@@ -219,6 +223,7 @@ footer a:hover{color:var(--text)}
     macArm: "{{mac_arm_url}}",
     macIntel: "{{mac_intel_url}}",
     ios: "{{ios_url}}",
+    android: "{{android_url}}",
     win: "{{win_url}}",
     linux: "{{linux_url}}"
   };
@@ -254,7 +259,7 @@ footer a:hover{color:var(--text)}
     var ua = navigator.userAgent;
     if (/HarmonyOS|OpenHarmony/i.test(ua)) return null;
     if (/iPhone|iPad|iPod/i.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(ua))) return links.ios;
-    if (/Android/i.test(ua)) return null;
+    if (/Android/i.test(ua)) return links.android;
     if (/Windows/i.test(ua)) return links.win;
     if (/Linux/i.test(ua)) return links.linux;
     if (/Mac OS X|Macintosh/i.test(ua)) {

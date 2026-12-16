@@ -11,7 +11,7 @@
 Keydog — 全键盘脑图 + 日记 + 便签 + 待办
 
 # description
-Keydog：全键盘脑图 + 日记 + 便签 + 待办，纯文本 .dog 文件。macOS / iOS / Windows / Linux 下载，Android / 鸿蒙制作中。
+Keydog：全键盘脑图 + 日记 + 便签 + 待办，纯文本 .dog 文件。macOS / iOS / Windows / Linux / Android 下载，鸿蒙制作中。
 
 # og_description
 像编辑器一样操作脑图。全键盘脑图 + 日记 + 便签 + 待办。
@@ -58,7 +58,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 下载
 
 # download_sub
-macOS / iOS 走 App Store（iOS 审核中）；Windows / Linux 安装包与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
+macOS / iOS 走 App Store（iOS 审核中）；Windows / Linux 安装包、Android APK 与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
 
 # mac_desc
 App Store · M 版：Apple 芯片（M1 及以上），macOS 15.0+ · Intel 版：macOS 12.0+
@@ -121,7 +121,18 @@ cd keydog && chmod +x main.bin && ./main.bin
 https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.204.f01688-linux-x64.tar.gz
 
 # android_desc
-制作中，暂未发布。
+Android 7.0+ · 免费、开源
+
+# android_list
+- 源码：<a href="https://github.com/lornally/keyios">keyios</a>
+- 安装时按提示允许「安装未知应用」
+- 版本 26.12.16.1
+
+# android_btn
+下载 Android APK
+
+# android_url
+https://github.com/lornally/keydog-releases/releases/download/v26.12.16.1/Keydog-26.12.16.1-android.apk
 
 # harmony_desc
 制作中，暂未发布。
