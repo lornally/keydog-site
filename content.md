@@ -130,15 +130,15 @@ https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/K
 说明
 
 # notes_sub
+问题反馈：<a href="https://github.com/lornally/keydog-releases/issues">GitHub Issues</a>（欢迎用中文提意见）。
 
+
+# notes
 移动版开源: <a href="https://github.com/lornally/keyios">keyios</a> 
 格式库开源: <a href="https://github.com/lornally/teadog">teadog</a> 
 
-# notes
-
 - Windows / Linux 版未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。
 
-- 问题反馈：<a href="https://github.com/lornally/keydog-releases/issues">GitHub Issues</a>（欢迎用中文提意见）。
 
 # privacy_title
 隐私
