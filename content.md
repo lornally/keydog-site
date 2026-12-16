@@ -20,7 +20,7 @@ macOS / iOS / Windows / Linux / Android 下载，鸿蒙制作中。
 macOS · Windows · Linux · iOS · Android · 鸿蒙
 
 # h1
-σ 脑图 日记 便签 待办 = ?
+脑图 日记 便签 待办 = ?
 
 # lead
 键盘+文本 = 写md一样写纯文本脑图? 反鼠标暴政? 双手不离键盘? 
