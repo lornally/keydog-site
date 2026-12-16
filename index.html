@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keydog — 全键盘操作的脑图软件</title>
-<meta name="description" content="Keydog 脑图软件：全键盘操作，纯文本 .dog 文件。Windows / Linux 本地版免费下载。">
+<title>Keydog — 全键盘脑图 + 日记 + 便签 + 待办</title>
+<meta name="description" content="Keydog：全键盘脑图 + 日记 + 便签 + 待办，纯文本 .dog 文件。macOS / iOS / Windows / Linux 下载，Android / 鸿蒙制作中。">
 <link rel="icon" type="image/png" href="assets/icon.png">
-<meta property="og:title" content="Keydog — 全键盘操作的脑图软件">
-<meta property="og:description" content="像编辑器一样操作脑图。Windows / Linux 本地版免费下载。">
+<meta property="og:title" content="Keydog — 全键盘脑图 + 日记 + 便签 + 待办">
+<meta property="og:description" content="像编辑器一样操作脑图。全键盘脑图 + 日记 + 便签 + 待办。">
 <meta property="og:image" content="assets/screenshot.png">
 <style>
 :root{
@@ -36,11 +36,12 @@ nav a:hover{color:var(--text); text-decoration:none}
 .eyebrow{display:inline-block; font-size:13px; color:var(--gold); border:1px solid rgba(223,190,98,.35); border-radius:999px; padding:3px 12px; margin-bottom:18px}
 h1{font-size:clamp(32px,5vw,52px); line-height:1.18; margin:0 0 18px; letter-spacing:-.5px}
 .lead{font-size:clamp(16px,2.2vw,20px); color:var(--muted); max-width:620px; margin:0 auto 30px}
-.cta{display:flex; justify-content:center; gap:14px; flex-wrap:wrap}
+.cta{display:flex; justify-content:center; align-items:center; gap:14px; flex-wrap:wrap}
 .btn{display:inline-block; padding:12px 22px; border-radius:10px; font-weight:600; font-size:15px; border:1px solid var(--line); color:var(--text); background:var(--panel)}
 .btn:hover{text-decoration:none; background:var(--panel2)}
 .btn.primary{background:var(--green); color:#0c1410; border-color:var(--green)}
 .btn.primary:hover{filter:brightness(1.06); background:var(--green)}
+.btn-lg{padding:14px 34px; font-size:16px}
 .meta{margin-top:16px; font-size:13px; color:var(--muted)}
 .shot{padding:26px 0 12px}
 .shot figure{margin:0; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--panel); box-shadow:0 24px 60px rgba(0,0,0,.45)}
@@ -60,6 +61,7 @@ h2{font-size:26px; margin:0 0 8px; letter-spacing:-.2px}
 .dl ul{margin:0; padding-left:18px; color:var(--muted); font-size:14px}
 .dl li{margin:4px 0}
 .dl .btn{margin-top:16px; font-size:14px; padding:10px 16px}
+.btns{display:flex; flex-wrap:wrap; gap:10px}
 pre{background:#0b0d0f; border:1px solid var(--line); border-radius:8px; padding:12px 14px; overflow-x:auto; font-size:12.5px; line-height:1.6; color:#cfd4d8; margin:12px 0 0}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .notes ul{margin:0; padding-left:20px; color:var(--muted); font-size:14.5px}
@@ -99,14 +101,15 @@ footer a:hover{color:var(--text)}
 <main>
   <div class="wrap">
     <section class="hero" style="border-top:0">
-      <span class="eyebrow">Windows / Linux 免费本地版 · macOS / iOS App Store</span>
-      <h1>全键盘操作的脑图软件</h1>
+      <span class="eyebrow">macOS 原生（iCloud + QuickLook）· Windows · Linux · iOS 原生（iCloud）· Android · 鸿蒙</span>
+      <h1>全键盘脑图 + 日记 + 便签 + 待办</h1>
       <p class="lead">像编辑器一样操作脑图。摆脱鼠标操作暴政，双手不必离开键盘。</p>
       <div class="cta">
-        <a class="btn primary" href="#download">查看全部下载</a>
+        <a class="btn primary btn-lg" id="auto-download" href="#download">下载</a>
+        <a class="btn" href="#download">查看全部下载</a>
         <a class="btn" href="https://github.com/lornally/keydog-releases/releases/latest">查看 Releases</a>
       </div>
-      <div class="meta">Windows · Linux · macOS · iOS · Android · 鸿蒙</div>
+      <div class="meta">macOS · Windows · Linux · iOS · Android · 鸿蒙</div>
     </section>
 
     <div class="shot">
@@ -157,9 +160,11 @@ footer a:hover{color:var(--text)}
       <div class="dl">
         <div class="card">
           <h3>macOS</h3>
-          <p>App Store · Apple 芯片（M1 及以上），macOS 15.0+</p>
-          <a class="btn primary" href="https://apps.apple.com/cn/app/keydog/id6772076327?mt=12">Mac App Store 下载</a>
-          <p style="margin:14px 0 0; font-size:13px">Intel Mac 请用 <a href="https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12">keydog for intel</a>（macOS 12.0+）</p>
+          <p>App Store · M 版：Apple 芯片（M1 及以上），macOS 15.0+ · Intel 版：macOS 12.0+</p>
+          <div class="btns">
+            <a class="btn primary" href="https://apps.apple.com/cn/app/keydog/id6772076327?mt=12">下载 M 版</a>
+            <a class="btn primary" href="https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12">下载 Intel 版</a>
+          </div>
         </div>
         <div class="card">
           <h3>iOS</h3>
@@ -213,6 +218,7 @@ cd keydog &amp;&amp; chmod +x main.bin &amp;&amp; ./main.bin</code></pre>
         <li>未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。</li>
         <li>标题点击改名不可用；在文件管理器里改名或移动文件后不跟随。</li>
         <li>macOS 主版本通过 Mac App Store 发布，保留 iCloud 同步与 QuickLook；iOS 版与 macOS 版共用同一 iCloud 日记。</li>
+        <li>桌面版不开源；移动版 <a href="https://github.com/lornally/keyios">keyios</a> 与格式库 <a href="https://github.com/lornally/teadog">teadog</a> 开源。</li>
         <li>问题反馈：<a href="https://github.com/lornally/keydog-releases/issues">GitHub Issues</a>（欢迎用中文提意见）。</li>
       </ul>
     </div>
@@ -232,7 +238,7 @@ cd keydog &amp;&amp; chmod +x main.bin &amp;&amp; ./main.bin</code></pre>
 
 <footer>
   <div class="wrap">
-    <div>© 2026 Keydog · 免费使用，不开源</div>
+    <div>© 2026 Keydog · 桌面版不开源，移动版与格式库开源</div>
     <div>
       <a href="https://github.com/lornally/keydog-releases/releases">Releases</a>
       ·
@@ -242,6 +248,72 @@ cd keydog &amp;&amp; chmod +x main.bin &amp;&amp; ./main.bin</code></pre>
     </div>
   </div>
 </footer>
+
+<script>
+(function () {
+  var links = {
+    macArm: "https://apps.apple.com/cn/app/keydog/id6772076327?mt=12",
+    macIntel: "https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12",
+    ios: "https://apps.apple.com/cn/app/id6834687727",
+    win: "https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.205.f01688-windows-x64.zip",
+    linux: "https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.204.f01688-linux-x64.tar.gz"
+  };
+  var btn = document.getElementById("auto-download");
+  if (!btn) return;
+
+  // 返回 true=Apple 芯片, false=Intel, null=判断不了
+  function webglAppleSilicon() {
+    try {
+      var gl = document.createElement("canvas").getContext("webgl");
+      var ext = gl && gl.getExtension("WEBGL_debug_renderer_info");
+      if (!ext) return null;
+      var r = gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || "";
+      if (/Apple/i.test(r)) return true;
+      if (/Intel|AMD|Radeon|NVIDIA/i.test(r)) return false;
+    } catch (e) {}
+    return null;
+  }
+
+  function isAppleSilicon() {
+    var uad = navigator.userAgentData;
+    if (uad && uad.getHighEntropyValues) {
+      return uad.getHighEntropyValues(["architecture"]).then(function (h) {
+        if (h.architecture === "arm") return true;
+        if (h.architecture === "x86") return false;
+        return webglAppleSilicon();
+      }).catch(function () { return webglAppleSilicon(); });
+    }
+    return Promise.resolve(webglAppleSilicon());
+  }
+
+  function pick() {
+    var ua = navigator.userAgent;
+    if (/HarmonyOS|OpenHarmony/i.test(ua)) return null;
+    if (/iPhone|iPad|iPod/i.test(ua) || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(ua))) return links.ios;
+    if (/Android/i.test(ua)) return null;
+    if (/Windows/i.test(ua)) return links.win;
+    if (/Linux/i.test(ua)) return links.linux;
+    if (/Mac OS X|Macintosh/i.test(ua)) {
+      return isAppleSilicon().then(function (arm) {
+        if (arm === null) return null;
+        return arm ? links.macArm : links.macIntel;
+      });
+    }
+    return null;
+  }
+
+  btn.addEventListener("click", function (e) {
+    e.preventDefault();
+    Promise.resolve(pick()).then(function (url) {
+      if (url) {
+        window.location.href = url;
+      } else {
+        document.getElementById("download").scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
