@@ -20,7 +20,7 @@ macOS / iOS / Windows / Linux / Android 下载，鸿蒙制作中。
 macOS · Windows · Linux · iOS · Android · 鸿蒙
 
 # h1
-脑图 · 日记 · 便签 · 待办
+脑图 · 日记 · 便签 · 待办 一站全解决
 
 # lead
 键盘+文本 = md一样的脑图, 推翻鼠标暴政, 纯正文本风味 
