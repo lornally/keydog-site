@@ -41,11 +41,10 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 界面截图（macOS 版；Windows / Linux 版布局与功能一致）
 
 # features_title
-功能
+思考, 生命之刻度, 用力思考, 是为人
 
 # features_sub
-最伟大的脑图软件 FreeMind 死了, 铁粉在他的尸体上竖起这个墓碑, 
-思考, 生命之刻度, 用力思考, 是为人
+伟大的freemind.app死了, 铁粉为他竖起墓碑,   
 
 # feature_cards
 - 流畅的脑图操作 | 方向键，空格，Tab ，Enter , cmd+方向键, alt+方向键, Ctrl+回车, cmd+回车, esc, 他们都是本来应该的含义。
