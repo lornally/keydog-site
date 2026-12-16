@@ -23,7 +23,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 脑图 · 日记 · 便签 · 待办 全融合
 
 # lead
-思考, 生命之刻度, 思考, 是人, keydog · 记录人类完整的一生
+思考 - 人类生命的刻度  keydog · 记录人类完整的一生
 
 # cta_download
 下载
