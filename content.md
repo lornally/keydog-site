@@ -23,7 +23,7 @@ macOS 原生（iCloud + QuickLook）· Windows · Linux · iOS 原生（iCloud�
 脑图+日记+便签+待办 = ?
 
 # lead
-写md一样写纯文本脑图。反鼠标暴政，双手不离键盘。 
+键盘+文本 = 写md一样写纯文本脑图? 反鼠标暴政? 双手不离键盘? 
 
 # cta_download
 下载
