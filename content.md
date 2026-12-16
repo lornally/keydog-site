@@ -23,7 +23,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 脑图 · 日记 · 便签 · 待办 全融合
 
 # lead
-键盘+文本 = md一样的脑图, 推翻鼠标暴政, 纯正文本风味 
+思考, 生命之刻度, 用力思考, 是为人, keydog · 记录生命
 
 # cta_download
 下载
@@ -41,7 +41,8 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 界面截图（macOS 版；Windows / Linux 版布局与功能一致）
 
 # features_title
-思考, 生命之刻度, 用力思考, 是为人
+
+键盘+文本 = md一样的脑图, 推翻鼠标暴政, 纯正文本风味 
 
 # features_sub
 伟大的freemind.app死了, 铁粉为他竖起墓碑
