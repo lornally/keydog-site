@@ -41,7 +41,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 界面截图（macOS 版；Windows / Linux 版布局与功能一致）
 
 # features_title
-伟大的freemind.app死了, 铁粉为他竖起墓碑
+伟大的freemind.app死了, 铁粉铸碑
 
 
 # features_sub
