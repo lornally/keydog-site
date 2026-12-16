@@ -44,7 +44,8 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 功能
 
 # features_sub
-最伟大的脑图软件是 FreeMind；在无法再使用它的那一刻，作为铁粉做了这个替代品。
+最伟大的脑图软件 FreeMind 死了, 铁粉在他的尸体上竖起这个墓碑, 
+思考, 生命之刻度, 用力思考, 是为人
 
 # feature_cards
 - 流畅的脑图操作 | 方向键，空格，Tab ，Enter , cmd+方向键, alt+方向键, Ctrl+回车, cmd+回车, esc, 他们都是本来应该的含义。
