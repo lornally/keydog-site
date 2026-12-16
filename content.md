@@ -44,7 +44,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 思考, 生命之刻度, 用力思考, 是为人
 
 # features_sub
-伟大的freemind.app死了, 铁粉为他竖起墓碑,   
+伟大的freemind.app死了, 铁粉为他竖起墓碑
 
 # feature_cards
 - 流畅的脑图操作 | 方向键，空格，Tab ，Enter , cmd+方向键, alt+方向键, Ctrl+回车, cmd+回车, esc, 他们都是本来应该的含义。
@@ -52,7 +52,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 - 待办 | 强大的待办汇总, 不仅仅是icloud日记, 本地日记一样汇总.
 - 便签 | 随时随地的便签功能.
 - 话题 | 聚合话题, 再也不怕之前的便签找不到了.
-- AI MCP支持 | 让ai可以输出脑图, 让ai的输出条理且易懂.
+- AI支持(MCP) | 让ai可以输出脑图, 让ai的输出条理且易懂.
 
 # download_title
 下载
