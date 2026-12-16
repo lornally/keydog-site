@@ -8,22 +8,22 @@
 -->
 
 # title
-Keydog — 全键盘脑图 + 日记 + 便签 + 待办
+Keydog键狗 — 全键盘/纯文本, 4合一脑图(脑图 + 日记 + 便签 + 待办)
 
 # description
-Keydog：全键盘脑图 + 日记 + 便签 + 待办，纯文本 .dog 文件。macOS / iOS / Windows / Linux / Android 下载，鸿蒙制作中。
+macOS / iOS / Windows / Linux / Android 下载，鸿蒙制作中。
 
 # og_description
-像编辑器一样操作脑图。全键盘脑图 + 日记 + 便签 + 待办。
+编辑markdown一样编辑纯文本脑图
 
 # eyebrow
 macOS 原生（iCloud + QuickLook）· Windows · Linux · iOS 原生（iCloud）· Android · 鸿蒙
 
 # h1
-全键盘脑图 + 日记 + 便签 + 待办
+(全键盘 + 纯文本) X (脑图 + 日记 + 便签 + 待办) = ?
 
 # lead
-像编辑器一样操作脑图。摆脱鼠标操作暴政，双手不必离开键盘。
+写md一样写纯文本脑图。反鼠标暴政，双手不离键盘。 
 
 # cta_download
 下载
@@ -52,7 +52,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 - 待办 | 强大的待办汇总, 不仅仅是icloud日记, 本地日记一样汇总.
 - 便签 | 随时随地的便签功能.
 - 话题 | 聚合话题, 再也不怕之前的便签找不到了.
-- AI MCP支持 | 让ai可以输出脑图, 让ai的输出有条理且移动.
+- AI MCP支持 | 让ai可以输出脑图, 让ai的输出条理且易懂.
 
 # download_title
 下载
@@ -146,7 +146,7 @@ https://github.com/lornally/keydog-releases/releases/download/v26.12.16.1/Keydog
 
 # notes
 - 移动版开源: <a href="https://github.com/lornally/keyios">keyios</a> 
-- 格式库开源: <a href="https://github.com/lornally/teadog">teadog</a> 
+- 纯文本脑图格式开源: <a href="https://github.com/lornally/teadog">teadog</a> 
 - Windows / Linux 版未签名、未做安装器，也暂无自动更新；升级请重新下载。Windows 首次运行会触发 SmartScreen。
 
 
