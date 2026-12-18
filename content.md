@@ -63,7 +63,7 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 <a href="https://github.com/lornally/keydog-releases/releases/latest">sha256 + 历史版本</a>
 
 # mac_title
-macOS - app store
+macOS - app store(中国免费)
 
 # mac_desc
 M 版：macOS 15.0+ 
@@ -82,7 +82,7 @@ https://apps.apple.com/cn/app/keydog/id6772076327?mt=12
 https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12
 
 # ios_title
-iOS - app store
+iOS - app store 免费
 
 # ios_desc
 iPhone · iOS 17+
@@ -97,7 +97,7 @@ App Store 链接
 https://apps.apple.com/cn/app/id6834687727
 
 # win_title
-Windows x64
+Windows x64 免费
 
 # win_desc
 Windows 10 1809+ / Windows 11
@@ -114,7 +114,7 @@ Windows 10 1809+ / Windows 11
 https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.205.f01688-windows-x64.zip
 
 # linux_title
-Linux x64
+Linux x64 免费
 
 # linux_desc
 Ubuntu 等主流 x64 发行版
