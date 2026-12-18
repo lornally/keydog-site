@@ -63,13 +63,14 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 macOS / iOS  App Store官方；Windows / Linux 安装包、Android APK 与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
 
 # mac_desc
-App Store · M 版：Apple 芯片（M1 及以上），macOS 15.0+ · Intel 版：macOS 12.0+
+ M 版：macOS 15.0+ 
+ Intel 版：macOS 12.0+
 
 # mac_arm_btn
-下载 M 版
+ M芯片
 
 # mac_intel_btn
-下载 Intel 版
+ Intel芯片
 
 # mac_arm_url
 https://apps.apple.com/cn/app/keydog/id6772076327?mt=12
