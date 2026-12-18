@@ -43,7 +43,7 @@ h1{font-size:clamp(32px,5vw,52px); line-height:1.18; margin:0 0 18px; letter-spa
 .btn.primary:hover{filter:brightness(1.06); background:var(--green)}
 .btn-lg{padding:14px 34px; font-size:16px}
 .meta{margin-top:16px; font-size:13px; color:var(--muted)}
-.shot{padding:26px 0 12px}
+.shot{padding:26px 0 12px; position:relative; left:50%; transform:translateX(-50%); width:min(1240px, calc(100vw - 48px))}
 .carousel{position:relative; height:min(782px, calc((100vw - 48px) * 2.1728)); background:#0d0d0d; border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 24px 60px rgba(0,0,0,.45)}
 .car-track{display:flex; height:100%; transition:transform .35s ease}
 .car-slide{flex:0 0 100%; height:100%; margin:0; display:flex; align-items:center; justify-content:center; background:#0d0d0d}
@@ -52,7 +52,7 @@ h1{font-size:clamp(32px,5vw,52px); line-height:1.18; margin:0 0 18px; letter-spa
 .car-btn:hover{background:rgba(255,255,255,.2)}
 .car-prev{left:16px}
 .car-next{right:16px}
-.car-toggle{position:absolute; left:16px; bottom:16px; z-index:2; width:64px; height:64px; padding:0; border-radius:999px; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.12); -webkit-backdrop-filter:blur(24px) saturate(180%); backdrop-filter:blur(24px) saturate(180%); box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.06); color:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center}
+.car-toggle{position:absolute; left:16px; bottom:16px; z-index:2; width:96px; height:96px; padding:0; border-radius:999px; border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.12); -webkit-backdrop-filter:blur(24px) saturate(180%); backdrop-filter:blur(24px) saturate(180%); box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(255,255,255,.06); color:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center}
 .car-toggle:hover{background:rgba(255,255,255,.2)}
 .car-toggle .ico-play{display:none}
 .car-toggle.paused .ico-pause{display:none}
@@ -63,6 +63,8 @@ h1{font-size:clamp(32px,5vw,52px); line-height:1.18; margin:0 0 18px; letter-spa
 .car-cap{font-size:13px; color:var(--muted); text-align:center; padding:10px 0 0; margin:0}
 section{padding:58px 0; border-top:1px solid var(--line)}
 h2{font-size:26px; margin:0 0 8px; letter-spacing:-.2px}
+.features-title{display:flex; align-items:center; gap:12px}
+.features-title img{width:52px; height:52px; flex:none; object-fit:contain}
 .sub{color:var(--muted); margin:0 0 28px; font-size:15px}
 .features{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
 .card{background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px}
@@ -90,6 +92,7 @@ footer a:hover{color:var(--text)}
   .features{grid-template-columns:1fr}
   .dl{grid-template-columns:1fr}
   nav{display:none}
+  .features-title img{width:40px; height:40px}
   .hero{padding-top:48px}
   section{padding:44px 0}
 }
@@ -145,8 +148,8 @@ footer a:hover{color:var(--text)}
         <button class="car-btn car-prev" type="button" aria-label="上一张">‹</button>
         <button class="car-btn car-next" type="button" aria-label="下一张">›</button>
         <button class="car-toggle" id="shot-toggle" type="button" aria-label="暂停轮播" title="暂停轮播">
-          <svg class="ico-pause" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
-          <svg class="ico-play" viewBox="0 0 16 16" width="28" height="28" aria-hidden="true"><path d="M4 2.5v11a.5.5 0 0 0 .76.43l9-5.5a.5.5 0 0 0 0-.86l-9-5.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg>
+          <svg class="ico-pause" viewBox="0 0 16 16" width="40" height="40" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1" fill="currentColor"/><rect x="9.5" y="2" width="3.5" height="12" rx="1" fill="currentColor"/></svg>
+          <svg class="ico-play" viewBox="0 0 16 16" width="40" height="40" aria-hidden="true"><path d="M4 2.5v11a.5.5 0 0 0 .76.43l9-5.5a.5.5 0 0 0 0-.86l-9-5.5A.5.5 0 0 0 4 2.5z" fill="currentColor"/></svg>
         </button>
       </div>
       <div class="car-dots" id="shot-dots"></div>
@@ -156,7 +159,7 @@ footer a:hover{color:var(--text)}
 
   <section id="features">
     <div class="wrap">
-      <h2>freemind(2000.6.27-2014.4.12), 思念她的第十二年</h2>
+      <h2 class="features-title"><img src="assets/freemind.png" alt="FreeMind">freemind(2000.6.27-2014.4.12), 思念她的第十二年</h2>
       <p class="sub">键盘+文本 = md一样的脑图, 推翻鼠标暴政, 纯正文本风味</p>
       <div class="features">
         <div class="card">
