@@ -60,10 +60,10 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 下载
 
 # download_sub
-<a href="https://github.com/lornally/keydog-releases/releases/latest">下载详情(sha256+历史版本)</a>
+<a href="https://github.com/lornally/keydog-releases/releases/latest">sha256 + 历史版本</a>
 
 # mac_title
-macOS
+macOS - app store
 
 # mac_desc
 M 版：macOS 15.0+ 
@@ -82,14 +82,13 @@ https://apps.apple.com/cn/app/keydog/id6772076327?mt=12
 https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12
 
 # ios_title
-iOS
+iOS - app store
 
 # ios_desc
 iPhone · iOS 17+
 
 # ios_list
 - 上架名称：keydog for ios
-- 当前审核中，App Store 链接在上线后生效
 
 # ios_btn
 App Store 链接
