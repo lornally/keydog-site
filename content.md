@@ -60,7 +60,7 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 下载
 
 # download_sub
-<a href="https://github.com/lornally/keydog-releases/releases/latest">下载地址</a>。
+<a href="https://github.com/lornally/keydog-releases/releases/latest">下载详情(sha256+历史版本)</a>
 
 # mac_title
 macOS
