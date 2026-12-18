@@ -64,7 +64,7 @@ macOS / iOS  App Store官方；Windows / Linux 安装包、Android APK 与 SHA25
 
 # mac_desc
  M 版：macOS 15.0+ 
- 
+ \n
  Intel 版：macOS 12.0+
 
 # mac_arm_btn
