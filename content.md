@@ -38,7 +38,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 macOS · Windows · Linux · iOS · Android · 鸿蒙
 
 # shot_caption
-界面截图（macOS 版；Windows / Linux 版布局与功能一致）
+桌面版截图
 
 # features_title
 freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
