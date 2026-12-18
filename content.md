@@ -135,10 +135,10 @@ cd keydog && chmod +x main.bin && ./main.bin
 https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.204.f01688-linux-x64.tar.gz
 
 # android_title
-Android
+Android · 免费、开源
 
 # android_desc
-Android 7.0+ · 免费、开源
+Android 7.0+ 
 
 # android_list
 - 源码：<a href="https://github.com/lornally/keyios">keyios</a>
@@ -152,7 +152,7 @@ Android 7.0+ · 免费、开源
 https://github.com/lornally/keydog-releases/releases/download/v26.12.16.1/Keydog-26.12.16.1-android.apk
 
 # harmony_title
-鸿蒙 HarmonyOS
+鸿蒙 HarmonyOS · 免费、开源
 
 # harmony_desc
 制作中，暂未发布。
