@@ -44,7 +44,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 手机版截图（iOS 版）
 
 # features_title
-freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
+freemind(2000.6.27-2014.4.12)离开我们12年了, 我很思念她
 
 
 # features_sub
