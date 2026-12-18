@@ -60,7 +60,7 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 下载
 
 # download_sub
-macOS / iOS 走 App Store（iOS 审核中）；Windows / Linux 安装包、Android APK 与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
+macOS / iOS  App Store官方；Windows / Linux 安装包、Android APK 与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
 
 # mac_desc
 App Store · M 版：Apple 芯片（M1 及以上），macOS 15.0+ · Intel 版：macOS 12.0+
