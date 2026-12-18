@@ -60,7 +60,10 @@ freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 下载
 
 # download_sub
-macOS / iOS  App Store官方；Windows / Linux 安装包、Android APK 与 SHA256 见 <a href="https://github.com/lornally/keydog-releases/releases/latest">Releases</a>。
+<a href="https://github.com/lornally/keydog-releases/releases/latest">下载地址</a>。
+
+# mac_title
+macOS
 
 # mac_desc
 M 版：macOS 15.0+ 
@@ -78,6 +81,9 @@ https://apps.apple.com/cn/app/keydog/id6772076327?mt=12
 # mac_intel_url
 https://apps.apple.com/cn/app/keydog-for-intel/id6777452500?mt=12
 
+# ios_title
+iOS
+
 # ios_desc
 iPhone · iOS 17+
 
@@ -90,6 +96,9 @@ App Store 链接
 
 # ios_url
 https://apps.apple.com/cn/app/id6834687727
+
+# win_title
+Windows x64
 
 # win_desc
 Windows 10 1809+ / Windows 11
@@ -104,6 +113,9 @@ Windows 10 1809+ / Windows 11
 
 # win_url
 https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.205.f01688-windows-x64.zip
+
+# linux_title
+Linux x64
 
 # linux_desc
 Ubuntu 等主流 x64 发行版
@@ -123,6 +135,9 @@ cd keydog && chmod +x main.bin && ./main.bin
 # linux_url
 https://github.com/lornally/keydog-releases/releases/download/v26.12.15.f01688/Keydog-26.12.15.204.f01688-linux-x64.tar.gz
 
+# android_title
+Android
+
 # android_desc
 Android 7.0+ · 免费、开源
 
@@ -136,6 +151,9 @@ Android 7.0+ · 免费、开源
 
 # android_url
 https://github.com/lornally/keydog-releases/releases/download/v26.12.16.1/Keydog-26.12.16.1-android.apk
+
+# harmony_title
+鸿蒙 HarmonyOS
 
 # harmony_desc
 制作中，暂未发布。
