@@ -44,7 +44,7 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 手机版截图（iOS 版）
 
 # features_title
-freemind(2000.6.27-2014.4.12), 思念她的第十二年
+freemind(2000.6.27-2014.4.12), 十二年生死两茫茫
 
 
 # features_sub
