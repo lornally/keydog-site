@@ -40,6 +40,9 @@ macOS · Windows · Linux · iOS · Android · 鸿蒙
 # shot_caption
 桌面版截图
 
+# shot_mobile_caption
+手机版截图（iOS 版）
+
 # features_title
 freemind(2000.6.27-2014.4.12)离开我们12年了, 我们都很怀念她
 
