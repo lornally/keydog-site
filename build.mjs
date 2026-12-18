@@ -42,7 +42,9 @@ for (const k of Object.keys(sections)) {
   } else if (k.endsWith("_cmd")) {
     vars[k] = esc(text(k));
   } else {
-    vars[k] = text(k);
+    // 正文里的换行转成 <br>；属性、URL 里的换行不转义
+    const keep = ["title", "description", "og_description"].includes(k) || k.endsWith("_url");
+    vars[k] = keep ? text(k) : text(k).replace(/\n/g, "<br>");
   }
 }
 
