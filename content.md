@@ -2,7 +2,7 @@
   官网所有文字都在这个文件里改。
   规则：
   - 「# key」开始一个文字块，key 不要改；下面写对应的文字
-  - 「- 」开头的行是列表项；feature_cards 每项格式：- 标题 | 描述
+  - 「- 」开头的行是列表项；行首缩进（空格）表示子列表；feature_cards 每项格式：- 标题 | 描述
   - 允许写简单的 HTML 标签，比如 <a> <code>
   - 改完运行 node build.mjs 生成 index.html（push 后 GitHub Action 也会自动构建）
 -->
