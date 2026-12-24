@@ -72,9 +72,11 @@ macOS - App Store / 本地版
 M 版：macOS 15.0+ · Intel 版：macOS 12.0+
 
 # mac_list
+
+- 本地版与 App Store 版功能一致（含 iCloud、QuickLook）
 -  M 芯片：<a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.207.4903e7/Keydog-26.12.25.207.4903e7.dmg">下载 dmg</a> · <a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.207.4903e7/Keydog-26.12.25.207.4903e7.pkg">下载 pkg</a>
 - Intel 芯片：<a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.208.4903e7/Keydog-i-26.12.25.208.4903e7.dmg">下载 dmg</a> · <a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.208.4903e7/Keydog-i-26.12.25.208.4903e7.pkg">下载 pkg</a>
-- 本地版与 App Store 版功能一致（含 iCloud、QuickLook）
+
 - App Store（中国区免费）：点下方按钮
 # mac_arm_btn
  M芯片 App Store
