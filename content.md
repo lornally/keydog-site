@@ -66,17 +66,22 @@ freemind(2000.6.27-2014.4.12), 思念她的第十二年
 <a href="https://github.com/lornally/keydog-releases/releases/latest">sha256 + 历史版本</a>
 
 # mac_title
-macOS - app store(中国免费)
+macOS - App Store / 本地版
 
 # mac_desc
-M 版：macOS 15.0+ 
-Intel 版：macOS 12.0+
+M 版：macOS 15.0+ · Intel 版：macOS 12.0+
+
+# mac_list
+- App Store（中国区免费）：点下方按钮
+- 本地版 M 芯片（26.12.25.207.4903e7）：<a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.207.4903e7/Keydog-26.12.25.207.4903e7.dmg">下载 dmg</a> · <a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.207.4903e7/Keydog-26.12.25.207.4903e7.pkg">下载 pkg</a>
+- 本地版 Intel 芯片（26.12.25.208.4903e7）：<a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.208.4903e7/Keydog-i-26.12.25.208.4903e7.dmg">下载 dmg</a> · <a href="https://github.com/lornally/keydog-releases/releases/download/v26.12.25.208.4903e7/Keydog-i-26.12.25.208.4903e7.pkg">下载 pkg</a>
+- 本地版为 Developer ID 签名 + Apple 公证，与 App Store 版功能一致（含 iCloud、QuickLook）
 
 # mac_arm_btn
- M芯片
+ M芯片 App Store
 
 # mac_intel_btn
- Intel芯片
+ Intel芯片 App Store
 
 # mac_arm_url
 https://apps.apple.com/cn/app/keydog/id6772076327?mt=12
